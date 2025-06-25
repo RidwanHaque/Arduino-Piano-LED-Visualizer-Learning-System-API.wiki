@@ -12,3 +12,7 @@ Welcome to the SmartKey_Studio_Piano_Learning_Ecosystem wiki!
 
 
 https://youtu.be/B-lzFz1RM4E?si=n3g-vZagvCniIt0f
+
+https://www.espressif.com/sites/default/files/documentation/[esp32-c6-wroom-1_wroom-1u_datasheet_en.pdf](https://www.espressif.com/sites/default/files/documentation/esp32-c6-wroom-1_wroom-1u_datasheet_en.pdf)
+
+https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c6/esp32-c6-devkitc-1/user_guide_v1.1.html
