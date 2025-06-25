@@ -9,3 +9,6 @@ Welcome to the SmartKey_Studio_Piano_Learning_Ecosystem wiki!
 ![image](https://github.com/user-attachments/assets/e9558c78-35cb-4753-8a06-c2cf20d35526)
 
 ![image](https://github.com/user-attachments/assets/82c6b9fb-7d4f-4d33-9b19-bc7f90db9507)
+
+
+https://youtu.be/B-lzFz1RM4E?si=n3g-vZagvCniIt0f
